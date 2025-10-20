@@ -1,0 +1,2 @@
+mkdir door_management_files
+./ai_door_management_module.sh
