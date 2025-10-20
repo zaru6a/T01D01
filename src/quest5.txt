@@ -1,0 +1,3 @@
+1. Used nano editor
+2. Changed STATUS to OPEN in door_1.conf
+3. Saved with Ctrl+O, exited with Ctrl+X
